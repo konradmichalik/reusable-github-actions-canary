@@ -1,0 +1,14 @@
+name: Canary PR labels debug
+
+on:
+  pull_request:
+    types: [opened, synchronize, edited]
+
+permissions: {}
+
+jobs:
+  labels:
+    uses: konradmichalik/reusable-github-actions/.github/workflows/pr-labels.yml@main
+    permissions:
+      pull-requests: write
+      issues: write
