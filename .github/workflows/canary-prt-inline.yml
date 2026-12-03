@@ -13,7 +13,3 @@ jobs:
       pull-requests: write
     steps:
       - run: echo "pull_request_target works inline"
-  reusable-no-perms:
-    uses: konradmichalik/reusable-github-actions/.github/workflows/security.yml@main
-    permissions:
-      contents: read
