@@ -17,3 +17,4 @@ Throwaway consumer for [konradmichalik/reusable-github-actions](https://github.c
 ## Before releasing a change to the source repository
 
 Run `workflow_dispatch` on `canary.yml` against the branch under test (change the `@main` refs in this repo's workflow files temporarily, or use a manual dispatch with a ref override) and confirm it is green before merging.
+<!-- label test -->
