@@ -1,11 +1,12 @@
 name: Canary PR labels
 
-# Runs on pull requests. pull_request_target reads this file from main, so a
-# change here only takes effect once it is merged. Open a test pull request with
-# a conventional commit title and check the labels, see the README.
+# Runs on pull requests. Not part of the scheduled canary run, open a throwaway
+# pull request with a conventional commit title and check the labels, see the
+# README. pull_request_target is blocked by default in public repositories since
+# 2 December 2026, so this uses pull_request.
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, reopened]
 
 permissions: {}
