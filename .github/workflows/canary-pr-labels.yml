@@ -1,0 +1,18 @@
+name: Canary PR labels
+
+# Runs on pull requests. pull_request_target reads this file from main, so a
+# change here only takes effect once it is merged. Open a test pull request with
+# a conventional commit title and check the labels, see the README.
+
+on:
+  pull_request_target:
+    types: [opened, edited, reopened]
+
+permissions: {}
+
+jobs:
+  labels:
+    uses: konradmichalik/reusable-github-actions/.github/workflows/pr-labels.yml@main
+    permissions:
+      pull-requests: write
+      issues: write
